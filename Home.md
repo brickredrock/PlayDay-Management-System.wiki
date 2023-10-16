@@ -18,6 +18,7 @@ Existing Series will open a standard directory dialog box where you will open th
 
 ### Rider Entry
 When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Rider Entry".
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window%20Updated.png?raw=true)
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Rider%20Entry%20Blank.png?raw=true)
 
