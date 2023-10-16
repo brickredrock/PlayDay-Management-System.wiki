@@ -76,3 +76,21 @@ Clicking "Drag" will bring up a dialog box noting that the arena is being dragge
 After each run, validate that the time has been entered in the "Time" field and click "Next" or "Previous" (normally Next).  This will save the time and move to the next rider.  Always click "Next" through each rider in the Event and Age Group until the system tells you to continue.
 
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Next%20Group%20Event.png?raw=true)
+
+### Show Results
+When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Show Results".
+
+![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window%20Updated.png?raw=true)
+![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Participants%20Blank.png?raw=true)
+
+A new window will appear to show results of the day's event and series standings.  Select the "Age Group" that you wish to review results for as well as the day of the "Series" you need.  Click the "Results" button.
+
+![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Show%20Results%20Blank.png?raw=true)
+
+This will also create an HTML document that lists the Series standings for all Buckle entries.  These will be located in the playday-files folder.
+
+You may have to expand or maximize the window to see the results for each group and day.  The top section represents the Buckle standings.  Event Grand Champion represents first place in each of the three events with Event Reserve Champion representing second place.  The grid beneath that will show the point totals for each rider in the event.  Blank boxes indicate that they have not rode in the event.
+
+The bottom section represents the winners/times for each of the riders overall if individual prizes or recognitions are to be awarded.  The times for each rider in that event are listed in each grid below each event with the fastest riders at the top and slowest at the bottom.  Riders with a 999.999 time are riders that received a "No Time" event or were disqualified.
+
+![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Show%20Results%20Selected.png?raw=true)
