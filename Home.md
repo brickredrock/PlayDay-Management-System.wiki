@@ -1,1 +1,68 @@
-Welcome to the PlayDay-Management-System wiki!
+Welcome to the PlayDay-Management-System wiki!  This page will be updated as a user guide for the application.
+
+### How to get it
+The program can be compiled from the GitHub page using the Main branch.  Binaries will be compiled and saved to https://drive.google.com/drive/folders/1c79R3G_ZYfEU7ecjSqfKWFVg0_EI09kx?usp=sharing when changes are committed to the Main branch.
+
+This application is still in development and an overview of current functionality can be viewed on the README for the Main branch.
+
+### Series Setup
+When opening the application there are two options, "New Series" and "Existing Series".  
+![](https://drive.google.com/file/d/13tcWes8cKdjRBqLdF5sLAT1azN8cu03i/view?usp=drive_link)
+
+New Series will open a dialog box that will allow you to name the series.  This will create a folder in the _playday-files_ directory with all the necessary data files that are used.  Type a name and click "OK".
+![](https://drive.google.com/file/d/13wTKBlxmQOXrLE96db-D5dEkEaunFhXG/view?usp=drive_link)
+
+Existing Series will open a standard directory dialog box where you will open the folder with the Play Day series you wish to use.  Find the folder you created previously, highlight it, and press "Select Folder".
+![](https://drive.google.com/file/d/1464VDhmEqjFqEzQOHWb8o7lSYNl9n-xJ/view?usp=drive_link)
+
+### Rider Entry
+When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Rider Entry".
+![](https://drive.google.com/file/d/147BPsGptDxFa1_yoQVhyiSVtVXYftv2k/view?usp=drive_link)
+![](https://drive.google.com/file/d/149GXbnU1rE6xNYsIiV97x250c2zqXg-N/view?usp=drive_link)
+
+A new window will appear to allow you to enter a rider one at a time.  At a minimum you must enter; Rider Name, Horse Name, Age Group, and Starting Week.  Once "Starting Week" is selected, individual event checkboxes are made visible to allow you to select the events that the rider will be entering in.  Series Member indicates they are riding for the full series and will be competing for a buckle.  Extra Horse are for exhibition rides and these will not be tallied in the Daily or Final standings.
+![](https://drive.google.com/file/d/149dvTGlhNyF-6BjWjgKdaEbvfO60VO1j/view?usp=drive_link)
+
+Click "Add" to save the rider.  This will clear the window and allow you to create more riders.  **Close this window before moving to the next.**
+
+### Participants
+When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Participants".
+![](https://drive.google.com/file/d/147BPsGptDxFa1_yoQVhyiSVtVXYftv2k/view?usp=drive_link)
+![](https://drive.google.com/file/d/14Hsb3n23Lr2j-G1v7exOn6Jru_MkYvdY/view?usp=drive_link)
+
+A new window will appear with a blank grid.  You may need to maximize or resize this window to see all necessary options.  From here pick the "Day" to signify which week of the series you are working with.  This will populate the grid with all the riders that have been registered for that series.  From here you can ensure that each rider is registered for the events that they will compete in by checking the appropriate checkbox in the event column.  Buckle indicates they are riding for the full series and will be competing for a buckle.  Extra Horse are for exhibition rides and these will not be tallied in the Daily or Final standings.
+![](https://drive.google.com/file/d/14KLCsHUXa8G37ofC1iRxqKtNTUPEzRPO/view?usp=drive_link)
+
+You can filter by Age Group in this view to only show riders for each group.  Only the checkboxes here can be modified.  **To save changes, you must click "Save".**
+
+Move will allow you to move a Rider to the end of the run list.  This is helpful if families have more than one rider in a group or multiple groups and need to space rides apart to allow any adjustments to be made between runs.  **Make sure to select the Age Group of the rider you wish to move.**  Click the "Move" button to open a dialog box that allows you to enter the Number.  **This is the grid number on the far left and not the rider number in the white**
+![](https://drive.google.com/file/d/14PHBecNGNyoIHa4Dt_XJTlANzUKl4bNg/view?usp=sharing)
+
+Print will open a browser (your system default browser, like Microsoft Edge) with a run list for each age group.  This can be necessary for announcers or gate workers.  By default it will print in Landscape mode but has worked fine in Portrait mode.
+
+**Close this window before going to another.**
+
+### Time Keeper
+When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Time Keeper".  This program will read times from a Farmtek Timer or any timer with a serial connection.  This currently requires the timer to be on Serial Port "COM3".  This can be run manually as well with times entered in Seconds (no restrictions on the number of decimal places at this time) and the format should be ###.### (example: 23.392)
+![](https://drive.google.com/file/d/147BPsGptDxFa1_yoQVhyiSVtVXYftv2k/view?usp=drive_link)
+![](https://drive.google.com/file/d/14TYgrEbGXsclJZaVYzF0u6yC2tifQIuP/view?usp=drive_link)
+
+To check the Serial Port, right click the Start Menu button and select "Device Manager".  Under _Ports (COM & LPT)_ look for the serial device you are connecting the timer to, if it says **(COM3)** next to it, you can close this window and continue on.  If not double click it, click the _Port Settings_ tab and click on "Advanced..."
+![](https://drive.google.com/file/d/14WCuKIfiKSYZvVWnepyEjgLy08cR_3YG/view?usp=drive_link)
+![](https://drive.google.com/file/d/14_5dJziM8ZIdl9novcqxPRGWcEsODw4c/view?usp=drive_link)
+
+From here you can change **COM Port Number** to "COM3".
+![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/COM%20Port%20Advanced.png?raw=true)
+
+A new window will appear with blank fields.  From here you must select the "Day" of the series, the "Age Group" that is running, and the "Event" that they will run.  Click the "Load" button.  If this event has already run the "Time" field will show the time that the rider made in their attempt. On the right hand side, you will see the Name and Horse of the competitor and how many riders are remaining in this age group.
+![](https://drive.google.com/file/d/14UT75LzuB4KWihoh4BUiiQGIjT9inSIO/view?usp=drive_link)
+
+**Automatic Time Tracking**
+With your timer connected, click the "Auto Entry" button before the rider leaves the gate.  A "Cancel" button will appear and a note below the "Load" button saying _Waiting for Timer..._.  When the run finishes and time rider crosses the beam of the timer, a time will appear in the "Time" box (within a second of completing the run).  If the timer sends an invalid time (at this time attributed to connection problems between computer and timer controller or potentially if the program doesn't wait long enough, although this has not been documented as of yet.), you will see an error window and the "Time" field will show error.  From here you can delete the message in the "Time" field and enter the correct time.  _You must adjust for any penalties as required by your rules or regulations.  This is done manually by entering the correct time in the "Time" field._
+
+**Drag**
+Clicking "Drag" will bring up a dialog box noting that the arena is being dragged.  This is just a safety measure to help prevent invalid time entries.
+
+**Next and Previous**
+After each run, validate that the time has been entered in the "Time" field and click "Next" or "Previous" (normally Next).  This will save the time and move to the next rider.  Always click "Next" through each rider in the Event and Age Group until the system tells you to continue.
+![](https://drive.google.com/file/d/14oPi1Z1Hr6kiuwH7ZltAYZ7AIsqE2UBA/view?usp=drive_link)
