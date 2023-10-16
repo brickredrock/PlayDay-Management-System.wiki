@@ -63,6 +63,7 @@ From here you can change **COM Port Number** to "COM3".
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/COM%20Port%20Advanced.png?raw=true)
 
 A new window will appear with blank fields.  From here you must select the "Day" of the series, the "Age Group" that is running, and the "Event" that they will run.  Click the "Load" button.  If this event has already run the "Time" field will show the time that the rider made in their attempt. On the right hand side, you will see the Name and Horse of the competitor and how many riders are remaining in this age group.
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Time%20Keeper%20Selected.png?raw=true)
 
 **Automatic Time Tracking**
