@@ -56,6 +56,7 @@ When a series is selected or created, your screen will refresh with 4 buttons an
 To check the Serial Port, right click the Start Menu button and select "Device Manager".  Under _Ports (COM & LPT)_ look for the serial device you are connecting the timer to, if it says **(COM3)** next to it, you can close this window and continue on.  If not double click it, click the _Port Settings_ tab and click on "Advanced..."
 
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Device%20Manager.png?raw=true)
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Port%20Settings.png?raw=true)
 
 From here you can change **COM Port Number** to "COM3".
