@@ -30,6 +30,7 @@ Click "Add" to save the rider.  This will clear the window and allow you to crea
 
 ### Participants
 When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Participants".
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window%20Updated.png?raw=true)
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Participants%20Blank.png?raw=true)
 
