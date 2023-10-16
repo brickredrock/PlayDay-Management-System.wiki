@@ -50,6 +50,7 @@ Print will open a browser (your system default browser, like Microsoft Edge) wit
 ### Time Keeper
 When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Time Keeper".  This program will read times from a Farmtek Timer or any timer with a serial connection.  This currently requires the timer to be on Serial Port "COM3".  This can be run manually as well with times entered in Seconds (no restrictions on the number of decimal places at this time) and the format should be ###.### (example: 23.392)
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window%20Updated.png?raw=true)
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Time%20Keeper%20Blank.png?raw=true)
 
 To check the Serial Port, right click the Start Menu button and select "Device Manager".  Under _Ports (COM & LPT)_ look for the serial device you are connecting the timer to, if it says **(COM3)** next to it, you can close this window and continue on.  If not double click it, click the _Port Settings_ tab and click on "Advanced..."
