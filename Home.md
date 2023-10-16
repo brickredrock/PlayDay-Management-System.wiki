@@ -20,6 +20,7 @@ Existing Series will open a standard directory dialog box where you will open th
 When a series is selected or created, your screen will refresh with 4 buttons and text to let you know which Play Day you are working with.  From here click "Rider Entry".
 
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window%20Updated.png?raw=true)
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Rider%20Entry%20Blank.png?raw=true)
 
 A new window will appear to allow you to enter a rider one at a time.  At a minimum you must enter; Rider Name, Horse Name, Age Group, and Starting Week.  Once "Starting Week" is selected, individual event checkboxes are made visible to allow you to select the events that the rider will be entering in.  Series Member indicates they are riding for the full series and will be competing for a buckle.  Extra Horse are for exhibition rides and these will not be tallied in the Daily or Final standings.
