@@ -40,6 +40,7 @@ A new window will appear with a blank grid.  You may need to maximize or resize 
 You can filter by Age Group in this view to only show riders for each group.  Only the checkboxes here can be modified.  **To save changes, you must click "Save".**
 
 Move will allow you to move a Rider to the end of the run list.  This is helpful if families have more than one rider in a group or multiple groups and need to space rides apart to allow any adjustments to be made between runs.  **Make sure to select the Age Group of the rider you wish to move.**  Click the "Move" button to open a dialog box that allows you to enter the Number.  **This is the grid number on the far left and not the rider number in the white**
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Move.png?raw=true)
 
 Print will open a browser (your system default browser, like Microsoft Edge) with a run list for each age group.  This can be necessary for announcers or gate workers.  By default it will print in Landscape mode but has worked fine in Portrait mode.
