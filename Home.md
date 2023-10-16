@@ -10,6 +10,7 @@ When opening the application there are two options, "New Series" and "Existing S
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window.png?raw=true)
 
 New Series will open a dialog box that will allow you to name the series.  This will create a folder in the _playday-files_ directory with all the necessary data files that are used.  Type a name and click "OK".
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/New%20Series.png?raw=true)
 
 Existing Series will open a standard directory dialog box where you will open the folder with the Play Day series you wish to use.  Find the folder you created previously, highlight it, and press "Select Folder".
