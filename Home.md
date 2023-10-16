@@ -6,7 +6,7 @@ The program can be compiled from the GitHub page using the Main branch.  Binarie
 This application is still in development and an overview of current functionality can be viewed on the README for the Main branch.
 
 ### Series Setup
-When opening the application there are two options, "New Series" and "Existing Series".  
+When opening the application there are two options, "New Series" and "Existing Series".
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Main%20Window.png?raw=true)
 
 New Series will open a dialog box that will allow you to name the series.  This will create a folder in the _playday-files_ directory with all the necessary data files that are used.  Type a name and click "OK".
