@@ -74,4 +74,5 @@ Clicking "Drag" will bring up a dialog box noting that the arena is being dragge
 
 **Next and Previous**
 After each run, validate that the time has been entered in the "Time" field and click "Next" or "Previous" (normally Next).  This will save the time and move to the next rider.  Always click "Next" through each rider in the Event and Age Group until the system tells you to continue.
+
 ![](https://github.com/brickredrock/PlayDay-Management-System/blob/main/docs/Next%20Group%20Event.png?raw=true)
